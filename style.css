@@ -1,0 +1,181 @@
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#e1d7ec,#cacfd8);
+    height:100vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.step-control{
+    display:none;
+}
+
+
+.quiz-box{
+    width:450px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(68, 58, 65, 0.842);
+}
+
+
+.progress{
+    height:8px;
+    background:#eee;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.progress-bar{
+    height:100%;
+    background:#cc2b96;
+    width:20%;
+    border-radius:10px;
+    transition:0.4s;
+}
+
+
+.step{
+    display:none;
+    animation:fade 0.4s ease;
+}
+
+#q1:checked ~ .quiz-box .step1,
+#q2:checked ~ .quiz-box .step2,
+#q3:checked ~ .quiz-box .step3,
+#q4:checked ~ .quiz-box .step4,
+#q5:checked ~ .quiz-box .step5,
+#q6:checked ~ .quiz-box .result{
+    display:block;
+}
+
+
+#q1:checked ~ .quiz-box .progress-bar{width:20%;}
+#q2:checked ~ .quiz-box .progress-bar{width:40%;}
+#q3:checked ~ .quiz-box .progress-bar{width:60%;}
+#q4:checked ~ .quiz-box .progress-bar{width:80%;}
+#q5:checked ~ .quiz-box .progress-bar{width:100%;}
+
+
+.question{
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+
+.option{
+    display:block;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    margin:10px 0;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.option:hover{
+    border-color:#de99e4;
+    background:#f0f4ff;
+}
+
+
+.option input{
+    display:none;
+}
+
+
+.option input:checked + span{
+    color:#cf83c5;
+    font-weight:bold;
+}
+
+
+.next-btn{
+    display:block;
+    margin-top:15px;
+    padding:10px;
+    background:#dbacc9;
+    color:#fff;
+    border-radius:6px;
+    text-align:center;
+    cursor:pointer;
+}
+
+
+.result{
+    text-align:center;
+}
+
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+
+
+
+
+    
+}
+
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+ .navbar{
+    margin: 0;
+     position: fixed;
+     top: 0;
+     width: 100%;
+     background-color: #ee60c3;
+     padding: 0;
+ }
+
+ @media screen (max-width:600px){
+    nav ul { 
+        flex-direction:column;
+        text-align:center;
+
+    }
+    h1 {
+        font-size: 20px;
+
+    }
+ }
+ 
+
+ @media screen (max-width:900px){
+    h1{
+        font-size:25px
+    }
+    
+ }
